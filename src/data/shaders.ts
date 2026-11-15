@@ -861,4 +861,13 @@ export const shaders: ShaderInfo[] = [
     author: 'dora',
     tags: ['circuit', 'pcb', 'neon', 'procedural', '2d'],
   },
+  {
+    id: 'XDS064',
+    name: 'Stratus Drift',
+    description:
+      'A volumetric flythrough of a stratocumulus deck at golden hour, marched in a single stateless pass. The cloud slab is clipped analytically before marching, then sampled front to back with three octaves of advected 3D value noise; because the noise domain streams backward in z the camera can hold station while the deck rushes past, which keeps long runs precision-safe. A vertical profile rounds the billows at the base and dissolves them into wispy tops, and a height-dependent shear of the noise domain leans the towers with the wind. Each step absorbs energy with Beer\u2019s law, empty space is skipped outright and rays exit early once opaque. A two-probe shadow march toward the low sun lights grazed edges while a powder term darkens the faces turned away, and a phase term warms the scattering as the view aligns with the sun. Aerial perspective sinks distant cloud into the hazed horizon, and the sky gradient and sun disc composite through whatever transmittance survives.',
+    fragmentShader: 'StratusDrift.frag',
+    author: 'dora',
+    tags: ['clouds', 'volumetric', 'raymarching', 'fbm', 'landscape', '3d', 'procedural'],
+  },
 ]
